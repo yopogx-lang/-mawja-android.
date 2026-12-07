@@ -91,7 +91,7 @@
   const CHANNEL_DEFAULTS = [
     {id:'amgad',name:'الشيخ أمجد سمير',handle:'@amgad_samir',searchTerm:'الشيخ أمجد سمير',url:'https://youtube.com/@amgad_samir',category:'دعوة ووعي',letter:'أ',color:'linear-gradient(145deg,#83a9ff,#555eb9)'},
     {id:'shaarawy',name:'الشيخ محمد متولي الشعراوي',handle:'@alsharawiofficial',searchTerm:'الشيخ محمد متولي الشعراوي',url:'https://youtube.com/@alsharawiofficial',category:'تفسير القرآن',letter:'ش',color:'linear-gradient(145deg,#c6a2e9,#8863b4)'},
-    {id:'saud',name:'القارئ سعود آل جمعة',handle:'@S_jumaa',searchTerm:'سعود آل جمعة Saud Al Juma',url:'https://www.youtube.com/channel/UCfjfubzW90LTtTvAvg7hryw',category:'تلاوات القرآن الكريم',letter:'س',color:'linear-gradient(145deg,#77c9a6,#27876f)'}
+    {id:'quranlife',name:'QURAN is LIFE',handle:'@quranislife_',searchTerm:'QURAN is LIFE',url:'https://www.youtube.com/@quranislife_',category:'قرآن وتلاوات',letter:'ق',color:'linear-gradient(145deg,#4b8d6b,#173c31)'}
   ];  const KEY = {api:'mawja_api_key_v1',channels:'mawja_channels_v1',meta:'mawja_meta_v1',videos:'mawja_videos_v1',saved:'mawja_saved_v1',sync:'mawja_sync_v1',token:'mawja_tokens_v1'};
   const safeRead = (k, fallback) => { try { const v = localStorage.getItem(k); return v === null ? fallback : JSON.parse(v); } catch { return fallback; } };
   const safeWrite = (k,v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { toast('مساحة التخزين ممتلئة؛ امسح بعض البيانات من المتصفح.','error'); return false; } };
